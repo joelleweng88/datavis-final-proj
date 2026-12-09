@@ -3,8 +3,8 @@
   --muted: #edffdf;
   --panel: #353645;
   --line: #b4b6d0;
-  --dem: #6a9eff;
-  --rep: #fb8695;
+  --dem: #6f6aff;
+  --rep: #fb86c4;
   --ind: #c48a16;
   --other: #5c6670;
   --focus: #1c1915;
@@ -84,7 +84,7 @@ body {
   background: var(--panel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%216b645a' d='M1 1l5 5 5-5'/%3E%3C/svg%3E")
     right 0.85rem center no-repeat;
   color: var(--ink);
-  border-radius: 0.4rem;
+  border-radius: 0.5 rem;
   padding: 0.5rem 2.2rem 0.5rem 0.75rem;
   font: inherit;
   font-size: 0.95rem;
@@ -141,7 +141,7 @@ body {
 
 .panel {
   border: 1px solid var(--line);
-  border-radius: 0.75rem;
+  border-radius: 0.3rem;
   padding: 0.45rem 0.4rem 0.15rem;
   box-shadow: 0 12px 40px rgba(40, 30, 10, 0.06);
   background:#020c1b;
@@ -261,7 +261,7 @@ body {
   transform: translate3d(0, 4px, 0);
   transition: opacity 120ms ease;
   background: var(--panel);
-  border-radius: 0.5rem;
+  border-radius: 0.3rem;
   padding: 0.65rem 0.8rem;
   font-size: 0.82rem;
   font-weight: bold;
@@ -321,7 +321,7 @@ body {
 .headlines-panel {
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 0.75rem;
+  border-radius: 0.3rem;
   padding: 0.85rem 0.9rem;
   box-shadow: 0 12px 40px rgba(40, 30, 10, 0.06);
   min-width: 0;

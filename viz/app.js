@@ -450,18 +450,29 @@ function renderChart(raceKey, silver = state.silver) {
     .y((d) => y(d.odds))
     .curve(d3.curveMonotoneX);
 
-  const sline = d3.line()
+  const s_dline = d3.line()
     .defined((d) => d.d_prob != null)
     .x((d) => x(d.date))
     .y((d) => y(d.d_prob))
     .curve(d3.curveMonotoneX);
 
+  const s_rline = d3.line()
+    .defined((d) => d.r_prob != null)
+    .x((d) => x(d.date))
+    .y((d) => y(d.r_prob))
+    .curve(d3.curveMonotoneX);
+
   g.append("path")
     .datum(silver_race)
     .attr("class", "candidate-line")
-    .attr("stroke", partyColor("D"))
-    .attr("stroke", "#6affad")
-    .attr("d", sline);
+    .attr("stroke", "#6adfff")
+    .attr("d", s_dline);
+
+   g.append("path")
+    .datum(silver_race)
+    .attr("class", "candidate-line")
+    .attr("stroke", "#ff8a6a")
+    .attr("d", s_rline);
 
 
   const lines = g.append("g").attr("class", "lines");
